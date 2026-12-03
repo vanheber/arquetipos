@@ -112,9 +112,9 @@ El Audaz no tiene miedo a los desafíos y busca constantemente la **innovación*
 Su marca es sinónimo de **coraje, determinación y pionerismo**. Inspira a las personas a salir de su zona de confort y a buscar sus sueños con pasión y audacia.
 
 ### Preguntas para reflexión
-- ¿Su marca valora la planificación y la organización?
-- ¿Busca ofrecer soluciones sólidas y eficientes para sus clientes?
-- ¿La precisión y la calidad son pilares fundamentales de su empresa?
+- ¿Su marca enfrenta los desafíos con audacia, sin miedo a equivocarse?
+- ¿Busca la innovación y el pionerismo, aunque eso contraríe al mercado?
+- ¿Su marca inspira a las personas a salir de su zona de conforto y a perseguir sus sueños?
 
 ### Términos Positivos
 - Audacia

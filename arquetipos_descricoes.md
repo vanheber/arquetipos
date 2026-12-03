@@ -112,9 +112,9 @@ O Audacioso não tem medo de desafios e busca constantemente a **inovação**. �
 Sua marca é sinônimo de **coragem, determinação e pioneirismo**. Inspira as pessoas a saírem da zona de conforto e a buscarem seus sonhos com paixão e ousadia.
 
 ### Perguntas para reflexão
-- Sua marca valoriza o planejamento e a organização?
-- Você busca oferecer soluções sólidas e eficientes para seus clientes?
-- A precisão e a qualidade são pilares fundamentais da sua empresa?
+- Sua marca enfrenta os desafios com ousadia, sem medo de errar?
+- Você busca a inovação e o pioneirismo, mesmo que isso contrarie o mercado?
+- Sua marca inspira as pessoas a saírem da zona de conforto e a perseguirem seus sonhos?
 
 ### Termos Positivos
 - Ousadia
